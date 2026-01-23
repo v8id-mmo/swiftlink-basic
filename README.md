@@ -1,13 +1,17 @@
 # C64 Ultimate internal SwiftLink modem usage example program for BASIC
 
-It's based on Bo Zimmerman's sample code from:
+
+### Disclaimer
+**This is not a bulletproof solution, but it can give some guidance and help for those who want to experiment with the internal modem in the C64U. There is no error checking, connections can be unstable, etc. Please check the [original project's readme](original-README.md) for details!**
+
+This is based on Bo Zimmerman's sample code from:
 https://www.zimmers.net/anonftp/pub/cbm/c64/comm/Swiftdriver.zip
 
 ![BASIC program](images/basic-program.png)
 
 ## How to use
 
-Download this repo, and check the included D64 file. You can find the needed files separately also here.
+Download this repo, and check the included D64 file. You can find the needed files separately also here. If you need .asm or LADS file, you can find them in the original zip.
 
 You'll need only 2 files:
 
@@ -59,7 +63,9 @@ You can use standard Hayes modem commands, you can find a list of the most commo
 Some useful examples:
 
 `AT` - Checks modem. If the response is `OK` then the modem is working correctly.
+
 `ATI` - Request modem information text
+
 `ATDT` - Connect to remote host. Format: `ATDT hostname:port`
 
 ### Use of the BASIC program
