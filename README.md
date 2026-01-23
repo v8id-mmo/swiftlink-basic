@@ -81,8 +81,9 @@ Connected to `bbs.retrocampus.com:6510` - **from BASIC!!**
 ### Possible issues
 
 #### Connection speed
-Please note, baud rates **higher** than 600 **can** cause unreliable connections using BASIC. To use higher baud rates, you will need to use assembly. Those speeds are not tested (by me).
+Please note, baud rates **higher** than 600 **can** cause unreliable connections using BASIC. To use higher baud rates, you will need to use assembly. Those speeds are not tested (by me). Maybe 1200 should work. Or not ;)
 
+#### Random freeze
 As stated in the [original readme](original-README.md), the included SwiftLink driver doesn't have any error checking, and after errors or with an unstable connection, the modem can completely freeze. Only after a full power cycle could be used again. (Menu/F1/Power&Reset/Power cycle)
 
 A simple reboot didn't helped for me.
